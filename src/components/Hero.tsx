@@ -1,5 +1,5 @@
 import { cn } from "@/lib/utils";
-import profileImage from "@/assets/images/my-profile.png";
+import profileImage from "@/assets/images/profile.jpg";
 import { Badge } from "./ui/badge";
 import { ScrollReveal } from "./ui/ScrollReveal";
 
@@ -34,16 +34,16 @@ export default function Hero({
         
         {/* Profile Image - First on Mobile, Second on Desktop */}
         <ScrollReveal direction="right" delay={0.2} className="flex-1 flex justify-center lg:justify-end items-end pb-8 lg:pb-16 lg:order-2">
-          <div className="w-64 h-64 sm:w-80 sm:h-80 lg:w-96 lg:h-96 rounded-full bg-gradient-to-r from-blue-500 via-purple-500 to-pink-500 p-[1px]">
-            <div className="w-full h-full rounded-full overflow-hidden bg-white dark:bg-black">
-              <img 
-                src={profileImage} 
-                alt={`${name} - Profile`}
-                className="w-full h-full object-cover object-top"
-              />
+            <div className="w-64 h-64 sm:w-80 sm:h-80 lg:w-96 lg:h-96 rounded-full bg-gradient-to-r from-blue-500 via-purple-500 to-pink-500 p-[1px]">
+              <div className="w-full h-full rounded-full overflow-hidden bg-white dark:bg-black">
+                <img 
+                  src={profileImage} 
+                  alt={`${name} - Profile`}
+                  className="w-full h-full object-cover object-top"
+                />
+              </div>
             </div>
-          </div>
-        </ScrollReveal>
+          </ScrollReveal>
 
         {/* Text Content - Second on Mobile, First on Desktop */}
         <div className="flex-1 text-center lg:text-left space-y-6 lg:order-1">
