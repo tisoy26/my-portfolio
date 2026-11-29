@@ -2,6 +2,729 @@
   "projects": [
     {
       "id": 1,
+      "title": "RCFE Connect",
+      "description": "A marketplace and operations platform for residential care facilities (RCFEs): a public facility directory, a lister portal for facility owners and an admin back office for reviews, trainings, invoicing and staff.",
+      "image": "/rcfeconnect/website-01-home.webp",
+      "images": [
+        "/rcfeconnect/admin-02-dashboard.webp",
+        "/rcfeconnect/admin-03-applications.webp",
+        "/rcfeconnect/admin-04-facility-reviews.webp",
+        "/rcfeconnect/admin-08-contact-messages.webp",
+        "/rcfeconnect/admin-09-profitability-leads.webp",
+        "/rcfeconnect/admin-11-blog.webp",
+        "/rcfeconnect/admin-12-trainings.webp",
+        "/rcfeconnect/admin-13-training-learners.webp",
+        "/rcfeconnect/admin-15-facility-options.webp",
+        "/rcfeconnect/admin-16-listers.webp",
+        "/rcfeconnect/admin-17-accounts.webp",
+        "/rcfeconnect/admin-18-facility-accounts.webp",
+        "/rcfeconnect/admin-19-services.webp",
+        "/rcfeconnect/admin-20-invoices.webp",
+        "/rcfeconnect/admin-22-staff.webp",
+        "/rcfeconnect/lister-02-dashboard.webp",
+        "/rcfeconnect/lister-03-facilities.webp",
+        "/rcfeconnect/lister-06-insights.webp",
+        "/rcfeconnect/lister-09-profitability.webp",
+        "/rcfeconnect/lister-10-inventory.webp",
+        "/rcfeconnect/lister-12-settings.webp",
+        "/rcfeconnect/website-02-facilities.webp",
+        "/rcfeconnect/website-03-blog.webp",
+        "/rcfeconnect/website-04-contact.webp",
+        "/rcfeconnect/website-05-trainings.webp",
+        "/rcfeconnect/website-06-logpath.webp",
+        "/rcfeconnect/website-07-rcfe-profitability-calculator.webp",
+        "/rcfeconnect/website-08-mobile-home.webp"
+      ],
+      "technologies": [
+        "Next.js",
+        "Laravel",
+        "MySQL",
+        "Stripe"
+      ],
+      "features": [
+        "Facility Directory & Listings",
+        "Lister Portal with Insights",
+        "RCFE Profitability Calculator",
+        "Facility Review Workflow",
+        "Online Trainings & Learners",
+        "Blog CMS",
+        "Invoices & Stripe Payments",
+        "Role-based Admin Accounts"
+      ],
+      "liveUrl": "",
+      "githubUrl": "",
+      "featured": false
+    },
+    {
+      "id": 2,
+      "title": "LogPath – Care Home Management",
+      "description": "An all-in-one operations app for residential care homes, with an admin workspace for resident care and compliance and a phone app for caregivers on shift.",
+      "image": "/logpath/admin-02-dashboard.webp",
+      "images": [
+        "/logpath/admin-03-resident-care.webp",
+        "/logpath/admin-04-emar.webp",
+        "/logpath/admin-05-alerts.webp",
+        "/logpath/admin-06-notes.webp",
+        "/logpath/admin-07-incidents.webp",
+        "/logpath/admin-08-calendar.webp",
+        "/logpath/admin-09-endorsements.webp",
+        "/logpath/admin-10-listings.webp",
+        "/logpath/admin-11-staff-files.webp",
+        "/logpath/admin-13-training-compliance.webp",
+        "/logpath/admin-14-visitors.webp",
+        "/logpath/admin-15-feedback.webp",
+        "/logpath/admin-16-inventory.webp",
+        "/logpath/admin-17-invoicing.webp",
+        "/logpath/admin-19-mock-inspection.webp",
+        "/logpath/admin-20-schedule.webp",
+        "/logpath/admin-23-administration-team.webp",
+        "/logpath/admin-24-facility.webp",
+        "/logpath/admin-26-audit-log.webp",
+        "/logpath/admin-27-security.webp",
+        "/logpath/admin-28-how-it-works.webp",
+        "/logpath/admin-29-resident-emar-overview.webp",
+        "/logpath/caregiver-phone-02-home.webp",
+        "/logpath/caregiver-phone-03-care-how-it-works.webp",
+        "/logpath/caregiver-phone-04-care-clock.webp",
+        "/logpath/caregiver-phone-05-care-staff-forms-personal-data.webp",
+        "/logpath/caregiver-phone-06-care-staff-forms-availability.webp",
+        "/logpath/caregiver-phone-07-care-staff-forms-live-scan.webp",
+        "/logpath/caregiver-phone-08-care-meds.webp",
+        "/logpath/caregiver-phone-09-care-tasks.webp",
+        "/logpath/caregiver-phone-10-care-calendar.webp",
+        "/logpath/caregiver-phone-11-care-notes.webp",
+        "/logpath/caregiver-phone-12-resident-profile-1.webp",
+        "/logpath/caregiver-phone-13-resident-profile-2.webp"
+      ],
+      "technologies": [
+        "Next.js",
+        "Laravel",
+        "MySQL"
+      ],
+      "features": [
+        "Resident Care Plans",
+        "eMAR (Medication Records)",
+        "Incidents & Alerts",
+        "Caregiver Clock In/Out",
+        "Staff Files & Training Compliance",
+        "Mock Inspections",
+        "Inventory & Invoicing",
+        "Audit Log & Security"
+      ],
+      "liveUrl": "",
+      "githubUrl": "",
+      "featured": false
+    },
+    {
+      "id": 3,
+      "title": "Elite Fleet Hauling",
+      "description": "A trucking platform covering driver training courses, driver applications and truck rentals, with a public website, a web admin and mobile apps for prime and sub-contractors.",
+      "image": "/elite-fleet-hauling/web-admin-02-admin-dashboard.webp",
+      "images": [
+        "/elite-fleet-hauling/mobile-prime-contractor-03-home.webp",
+        "/elite-fleet-hauling/mobile-prime-contractor-04-applicants.webp",
+        "/elite-fleet-hauling/mobile-prime-contractor-05-drivers.webp",
+        "/elite-fleet-hauling/mobile-prime-contractor-06-rent.webp",
+        "/elite-fleet-hauling/mobile-prime-contractor-07-profile.webp",
+        "/elite-fleet-hauling/mobile-sub-contractor-03-home.webp",
+        "/elite-fleet-hauling/mobile-sub-contractor-04-explore.webp",
+        "/elite-fleet-hauling/mobile-sub-contractor-05-drivers.webp",
+        "/elite-fleet-hauling/mobile-sub-contractor-06-rent.webp",
+        "/elite-fleet-hauling/mobile-sub-contractor-07-profile.webp",
+        "/elite-fleet-hauling/web-admin-03-admin-courses.webp",
+        "/elite-fleet-hauling/web-admin-04-admin-students.webp",
+        "/elite-fleet-hauling/web-admin-05-admin-driver-applications.webp",
+        "/elite-fleet-hauling/web-admin-06-admin-user-management.webp",
+        "/elite-fleet-hauling/web-admin-07-admin-payments.webp",
+        "/elite-fleet-hauling/web-admin-08-admin-tax-exempt.webp",
+        "/elite-fleet-hauling/web-admin-09-admin-coupons.webp",
+        "/elite-fleet-hauling/web-admin-10-admin-mentorship.webp",
+        "/elite-fleet-hauling/web-admin-11-admin-emails.webp",
+        "/elite-fleet-hauling/web-admin-12-admin-settings.webp",
+        "/elite-fleet-hauling/web-prime-contractor-02-contractor-dashboard.webp",
+        "/elite-fleet-hauling/web-public-01-home.webp",
+        "/elite-fleet-hauling/web-public-02-mobile-home.webp"
+      ],
+      "technologies": [
+        "Laravel",
+        "React",
+        "React Native (Expo)",
+        "Stripe"
+      ],
+      "features": [
+        "Driver Training Courses",
+        "Driver Applications",
+        "Truck Rentals",
+        "Prime & Sub-contractor Mobile Apps",
+        "Stripe Payments & Coupons",
+        "Mentorship Program",
+        "Tax-exempt Handling",
+        "Email Management"
+      ],
+      "liveUrl": "",
+      "githubUrl": "",
+      "featured": false
+    },
+    {
+      "id": 4,
+      "title": "NCMC – Medical Clinic Website & Admin",
+      "description": "A medical clinic website with online appointment booking, plus an admin panel for managing patients and appointments.",
+      "image": "/ncmc/website-01-home.webp",
+      "images": [
+        "/ncmc/admin-02-admin.webp",
+        "/ncmc/admin-03-admin-appointments.webp",
+        "/ncmc/admin-04-admin-patients.webp",
+        "/ncmc/admin-05-appointment-detail.webp",
+        "/ncmc/admin-06-new-patient.webp",
+        "/ncmc/admin-07-patient-detail.webp",
+        "/ncmc/website-02-services.webp",
+        "/ncmc/website-03-addiction-medicine.webp",
+        "/ncmc/website-04-about.webp",
+        "/ncmc/website-05-insurance.webp",
+        "/ncmc/website-06-contact.webp",
+        "/ncmc/website-07-booking.webp",
+        "/ncmc/website-08-mobile-home.webp"
+      ],
+      "technologies": [
+        "Next.js",
+        "Laravel",
+        "MySQL"
+      ],
+      "features": [
+        "Online Appointment Booking",
+        "Services & Insurance Pages",
+        "Patient Records",
+        "Appointment Management",
+        "Email Notifications",
+        "Mobile Responsive"
+      ],
+      "liveUrl": "",
+      "githubUrl": "",
+      "featured": false
+    },
+    {
+      "id": 5,
+      "title": "ASAS Building Management Portal",
+      "description": "A building management portal where admins handle residents, buildings, payments and announcements, and residents pay bills, chat and file requests.",
+      "image": "/bms-asas-portal/admin-02-dashboard.webp",
+      "images": [
+        "/bms-asas-portal/admin-03-reports.webp",
+        "/bms-asas-portal/admin-04-residents.webp",
+        "/bms-asas-portal/admin-05-announcements.webp",
+        "/bms-asas-portal/admin-06-calendar.webp",
+        "/bms-asas-portal/admin-07-requests.webp",
+        "/bms-asas-portal/admin-08-payment-requests.webp",
+        "/bms-asas-portal/admin-09-assign-payments.webp",
+        "/bms-asas-portal/admin-10-payments.webp",
+        "/bms-asas-portal/admin-11-transactions.webp",
+        "/bms-asas-portal/admin-12-buildings.webp",
+        "/bms-asas-portal/admin-13-new-resident.webp",
+        "/bms-asas-portal/admin-14-new-announcement.webp",
+        "/bms-asas-portal/resident-02-home.webp",
+        "/bms-asas-portal/resident-03-chat.webp",
+        "/bms-asas-portal/resident-05-bills.webp",
+        "/bms-asas-portal/resident-06-my-requests.webp",
+        "/bms-asas-portal/resident-07-events.webp",
+        "/bms-asas-portal/resident-08-account.webp",
+        "/bms-asas-portal/resident-09-new-request.webp"
+      ],
+      "technologies": [
+        "Next.js",
+        "Laravel",
+        "MySQL"
+      ],
+      "features": [
+        "Resident Management",
+        "Bills & Payment Requests",
+        "Transactions",
+        "Maintenance Requests",
+        "Announcements & Events",
+        "Resident Chat",
+        "Multi-building Support",
+        "Reports"
+      ],
+      "liveUrl": "",
+      "githubUrl": "",
+      "featured": false
+    },
+    {
+      "id": 6,
+      "title": "ChadGPT – Executive Desk",
+      "description": "A virtual office for an executive and their secretary to share a calendar, tasks, documents and contacts, with expiring-document tracking.",
+      "image": "/chadgpt/boss-02-dashboard.webp",
+      "images": [
+        "/chadgpt/admin-02-admin.webp",
+        "/chadgpt/admin-03-admin-logs.webp",
+        "/chadgpt/admin-04-admin-profile.webp",
+        "/chadgpt/admin-05-admin-accounts-1.webp",
+        "/chadgpt/boss-03-calendar.webp",
+        "/chadgpt/boss-04-tasks.webp",
+        "/chadgpt/boss-05-documents.webp",
+        "/chadgpt/boss-06-contacts.webp",
+        "/chadgpt/boss-07-notifications.webp",
+        "/chadgpt/boss-08-profile.webp",
+        "/chadgpt/secretary-02-dashboard.webp",
+        "/chadgpt/secretary-03-calendar.webp",
+        "/chadgpt/secretary-04-tasks.webp",
+        "/chadgpt/secretary-05-documents.webp",
+        "/chadgpt/secretary-06-contacts.webp",
+        "/chadgpt/secretary-07-notifications.webp",
+        "/chadgpt/secretary-08-profile.webp"
+      ],
+      "technologies": [
+        "Laravel",
+        "MySQL"
+      ],
+      "features": [
+        "Shared Calendar with Workload View",
+        "Task Assignment",
+        "Document Expiry Tracking",
+        "Contacts",
+        "Notifications",
+        "Boss / Secretary / Admin Roles",
+        "Admin Logs"
+      ],
+      "liveUrl": "",
+      "githubUrl": "",
+      "featured": false
+    },
+    {
+      "id": 7,
+      "title": "DSS – Logistics System",
+      "description": "A logistics decision-support system for tracking deliveries, planning routes and allocations, and measuring trucking sales against KPIs per province.",
+      "image": "/dss/02-admin-dashboard.webp",
+      "images": [
+        "/dss/03-admin-master-data-provinces.webp",
+        "/dss/04-admin-master-data-area-groups.webp",
+        "/dss/05-admin-master-data-areas.webp",
+        "/dss/06-admin-master-data-clients.webp",
+        "/dss/07-admin-master-data-products.webp",
+        "/dss/08-admin-delivery-orders.webp",
+        "/dss/09-admin-route-planner.webp",
+        "/dss/10-admin-allocation-planner.webp",
+        "/dss/11-admin-sales-tracking.webp",
+        "/dss/12-new-delivery-order.webp",
+        "/dss/13-delivery-order-detail.webp",
+        "/dss/14-notifications.webp",
+        "/dss/15-users.webp"
+      ],
+      "technologies": [
+        "Laravel",
+        "React",
+        "Inertia.js",
+        "MySQL"
+      ],
+      "features": [
+        "Delivery Orders & Monitoring",
+        "Route Planner",
+        "Allocation Planner",
+        "Sales & KPI Tracking",
+        "Province / Area Master Data",
+        "Client & Product Management",
+        "Excel Export"
+      ],
+      "liveUrl": "",
+      "githubUrl": "",
+      "featured": false
+    },
+    {
+      "id": 8,
+      "title": "LeadFinder",
+      "description": "A lead generation tool for finding business leads, organizing them by category and interest, and reaching out with email templates.",
+      "image": "/leadfinder/02-dashboard.webp",
+      "images": [
+        "/leadfinder/03-find-leads.webp",
+        "/leadfinder/04-all-leads.webp",
+        "/leadfinder/05-search-results.webp",
+        "/leadfinder/06-leads-interested.webp",
+        "/leadfinder/07-lead-detail.webp",
+        "/leadfinder/08-email-templates.webp",
+        "/leadfinder/09-users.webp",
+        "/leadfinder/10-settings-lead-sources.webp",
+        "/leadfinder/11-settings-categories.webp",
+        "/leadfinder/12-settings-profile.webp"
+      ],
+      "technologies": [
+        "Laravel",
+        "React",
+        "Inertia.js"
+      ],
+      "features": [
+        "Lead Search",
+        "Lead Tracking & Status",
+        "Email Templates",
+        "Lead Sources & Categories",
+        "Excel Export",
+        "User Management"
+      ],
+      "liveUrl": "",
+      "githubUrl": "",
+      "featured": false
+    },
+    {
+      "id": 9,
+      "title": "SmartVet – Veterinary Clinic System",
+      "description": "A veterinary clinic system for pet records, inventory, billing and reports, with a super admin for managing clinic accounts.",
+      "image": "/smartvet/clinic-02-dashboard.webp",
+      "images": [
+        "/smartvet/admin-02-user-management.webp",
+        "/smartvet/admin-03-profile-settings.webp",
+        "/smartvet/clinic-03-pet-records.webp",
+        "/smartvet/clinic-04-inventory-management.webp",
+        "/smartvet/clinic-05-billing.webp",
+        "/smartvet/clinic-06-reports.webp",
+        "/smartvet/clinic-07-clinic-settings.webp",
+        "/smartvet/clinic-08-pet-record-detail.webp"
+      ],
+      "technologies": [
+        "Laravel",
+        "React",
+        "Inertia.js",
+        "MySQL"
+      ],
+      "features": [
+        "Pet Records",
+        "Inventory Management",
+        "Billing",
+        "Reports & Excel Export",
+        "Clinic Settings",
+        "Multi-clinic User Management"
+      ],
+      "liveUrl": "",
+      "githubUrl": "",
+      "featured": false
+    },
+    {
+      "id": 10,
+      "title": "School Management System",
+      "description": "A school management system with dashboards for admins, staff, teachers and students, covering enrollment, timetables, grades and attendance.",
+      "image": "/sms/admin-02-admin-dashboard.webp",
+      "images": [
+        "/sms/admin-03-admin-users.webp",
+        "/sms/admin-04-admin-school-years.webp",
+        "/sms/admin-05-admin-year-levels.webp",
+        "/sms/admin-06-admin-sections.webp",
+        "/sms/admin-07-admin-subjects.webp",
+        "/sms/admin-08-admin-teacher-assignments.webp",
+        "/sms/admin-09-admin-schedules.webp",
+        "/sms/admin-10-admin-timetable.webp",
+        "/sms/admin-11-admin-announcements.webp",
+        "/sms/admin-12-admin-events.webp",
+        "/sms/admin-13-admin-chatbot-responses.webp",
+        "/sms/admin-14-admin-audit-logs.webp",
+        "/sms/admin-15-admin-settings.webp",
+        "/sms/staff-02-staff-dashboard.webp",
+        "/sms/staff-03-staff-students.webp",
+        "/sms/staff-04-staff-enrollment.webp",
+        "/sms/staff-05-staff-sections.webp",
+        "/sms/staff-06-staff-reports.webp",
+        "/sms/student-02-student-dashboard.webp",
+        "/sms/student-03-student-events.webp",
+        "/sms/student-04-student-announcements.webp",
+        "/sms/student-05-student-schedule.webp",
+        "/sms/teacher-02-teacher-dashboard.webp",
+        "/sms/teacher-03-teacher-schedule.webp",
+        "/sms/teacher-04-teacher-classes.webp",
+        "/sms/teacher-05-teacher-attendance.webp",
+        "/sms/teacher-06-teacher-grades.webp",
+        "/sms/teacher-07-teacher-modules.webp",
+        "/sms/teacher-08-teacher-reports.webp",
+        "/sms/teacher-09-class-gradebook.webp",
+        "/sms/teacher-10-class-attendance.webp",
+        "/sms/teacher-11-class-report.webp"
+      ],
+      "technologies": [
+        "Laravel",
+        "React",
+        "Inertia.js",
+        "MySQL"
+      ],
+      "features": [
+        "Enrollment",
+        "Timetables & Schedules",
+        "Gradebook",
+        "Attendance",
+        "Learning Modules",
+        "Announcements & Events",
+        "Chatbot Responses",
+        "PDF Reports"
+      ],
+      "liveUrl": "",
+      "githubUrl": "",
+      "featured": false
+    },
+    {
+      "id": 11,
+      "title": "Student Information System",
+      "description": "A student information system for admins, staff, teachers and students, with sections, schedules, grades and attendance.",
+      "image": "/sis/admin-02-admin-dashboard.webp",
+      "images": [
+        "/sis/admin-03-admin-users.webp",
+        "/sis/admin-04-admin-school-years.webp",
+        "/sis/admin-05-admin-year-levels.webp",
+        "/sis/admin-06-admin-sections.webp",
+        "/sis/admin-07-admin-subjects.webp",
+        "/sis/admin-08-admin-teacher-assignments.webp",
+        "/sis/admin-09-admin-schedules.webp",
+        "/sis/admin-10-admin-announcements.webp",
+        "/sis/admin-11-admin-events.webp",
+        "/sis/admin-12-admin-chatbot-responses.webp",
+        "/sis/admin-13-admin-audit-logs.webp",
+        "/sis/admin-14-admin-settings.webp",
+        "/sis/staff-02-staff-dashboard.webp",
+        "/sis/staff-03-staff-students.webp",
+        "/sis/staff-04-staff-enrollment.webp",
+        "/sis/staff-05-staff-sections.webp",
+        "/sis/staff-06-staff-reports.webp",
+        "/sis/student-02-student-dashboard.webp",
+        "/sis/student-03-student-events.webp",
+        "/sis/student-04-student-announcements.webp",
+        "/sis/student-05-student-schedule.webp",
+        "/sis/teacher-02-teacher-dashboard.webp",
+        "/sis/teacher-03-teacher-classes.webp",
+        "/sis/teacher-04-teacher-attendance.webp",
+        "/sis/teacher-05-teacher-grades.webp",
+        "/sis/teacher-06-teacher-reports.webp",
+        "/sis/teacher-07-class-gradebook.webp",
+        "/sis/teacher-08-class-attendance.webp",
+        "/sis/teacher-09-class-report.webp"
+      ],
+      "technologies": [
+        "Laravel",
+        "React",
+        "Inertia.js",
+        "MySQL"
+      ],
+      "features": [
+        "Student Records & Enrollment",
+        "Sections & Subjects",
+        "Teacher Assignments",
+        "Gradebook & Attendance",
+        "Announcements & Events",
+        "Audit Logs",
+        "PDF Reports"
+      ],
+      "liveUrl": "",
+      "githubUrl": "",
+      "featured": false
+    },
+    {
+      "id": 12,
+      "title": "Library Management System",
+      "description": "A school library system for cataloguing books, borrowing and returning by scan, tracking penalties and reporting on overdue items.",
+      "image": "/lms/admin-02-dashboard.webp",
+      "images": [
+        "/lms/admin-03-books.webp",
+        "/lms/admin-04-books-create.webp",
+        "/lms/admin-05-categories.webp",
+        "/lms/admin-06-authors.webp",
+        "/lms/admin-07-publishers.webp",
+        "/lms/admin-08-material-types.webp",
+        "/lms/admin-09-students.webp",
+        "/lms/admin-10-inventory.webp",
+        "/lms/admin-11-archives.webp",
+        "/lms/admin-12-reports.webp",
+        "/lms/admin-13-calendar.webp",
+        "/lms/admin-14-users.webp",
+        "/lms/admin-15-roles.webp",
+        "/lms/admin-16-settings.webp",
+        "/lms/admin-17-terms-manage.webp",
+        "/lms/admin-18-activity-logs.webp",
+        "/lms/admin-20-reports-overdue.webp",
+        "/lms/admin-21-profile.webp",
+        "/lms/admin-22-change-password.webp",
+        "/lms/librarian-02-dashboard.webp",
+        "/lms/librarian-03-books.webp",
+        "/lms/librarian-04-books-create.webp",
+        "/lms/librarian-05-categories.webp",
+        "/lms/librarian-06-authors.webp",
+        "/lms/librarian-07-publishers.webp",
+        "/lms/librarian-08-material-types.webp",
+        "/lms/librarian-09-scan.webp",
+        "/lms/librarian-10-students.webp",
+        "/lms/librarian-11-borrowing.webp",
+        "/lms/librarian-12-returning.webp",
+        "/lms/librarian-13-inventory.webp",
+        "/lms/librarian-14-archives.webp",
+        "/lms/librarian-15-penalties.webp",
+        "/lms/librarian-16-reports.webp",
+        "/lms/librarian-17-history.webp",
+        "/lms/librarian-18-calendar.webp",
+        "/lms/librarian-19-notifications.webp",
+        "/lms/librarian-20-profile.webp",
+        "/lms/librarian-21-change-password.webp",
+        "/lms/librarian-22-reports-overdue.webp"
+      ],
+      "technologies": [
+        "PHP",
+        "MySQL"
+      ],
+      "features": [
+        "Book Catalogue & Inventory",
+        "Barcode Scan Borrow/Return",
+        "Penalties",
+        "Overdue Reports",
+        "Student Records",
+        "Roles & Page Access",
+        "Activity Logs & Login History"
+      ],
+      "liveUrl": "",
+      "githubUrl": "",
+      "featured": false
+    },
+    {
+      "id": 13,
+      "title": "Ardent Care Homes Website",
+      "description": "A website for a group of assisted-living homes presenting care services, locations, a virtual tour and FAQs.",
+      "image": "/ardentcarehomes/01-home.webp",
+      "images": [
+        "/ardentcarehomes/02-care-services.webp",
+        "/ardentcarehomes/03-about.webp",
+        "/ardentcarehomes/04-virtual-tour.webp",
+        "/ardentcarehomes/05-contact.webp",
+        "/ardentcarehomes/06-care-services-assisted-living-board-and-care.webp",
+        "/ardentcarehomes/07-care-services-mobility-services.webp",
+        "/ardentcarehomes/08-care-services-memory-care.webp",
+        "/ardentcarehomes/09-care-services-respite-care.webp",
+        "/ardentcarehomes/10-care-services-hospice-palliative-support.webp",
+        "/ardentcarehomes/11-locations-ardent-manor.webp",
+        "/ardentcarehomes/12-locations-ardent-chateau.webp",
+        "/ardentcarehomes/13-locations.webp",
+        "/ardentcarehomes/14-faq.webp",
+        "/ardentcarehomes/15-mobile-home.webp"
+      ],
+      "technologies": [
+        "Next.js",
+        "React"
+      ],
+      "features": [
+        "Care Services Pages",
+        "Location Pages",
+        "Virtual Tour",
+        "FAQ",
+        "Contact Form",
+        "Mobile Responsive"
+      ],
+      "liveUrl": "",
+      "githubUrl": "",
+      "featured": false
+    },
+    {
+      "id": 14,
+      "title": "Simple Funerals Website",
+      "description": "A funeral services website with package comparisons, cremation and burial options, and contact enquiries.",
+      "image": "/simplefunerals-website/01-home.webp",
+      "images": [
+        "/simplefunerals-website/02-packages.webp",
+        "/simplefunerals-website/03-cremation.webp",
+        "/simplefunerals-website/04-burial.webp",
+        "/simplefunerals-website/05-about.webp",
+        "/simplefunerals-website/06-faqs.webp",
+        "/simplefunerals-website/07-contact.webp",
+        "/simplefunerals-website/08-packages-essential-farewell.webp",
+        "/simplefunerals-website/09-packages-classic-farewell.webp",
+        "/simplefunerals-website/10-packages-personalised-farewell.webp",
+        "/simplefunerals-website/11-privacy.webp",
+        "/simplefunerals-website/12-terms.webp",
+        "/simplefunerals-website/13-mobile-home.webp"
+      ],
+      "technologies": [
+        "Astro",
+        "Tailwind CSS"
+      ],
+      "features": [
+        "Funeral Packages",
+        "Cremation & Burial Pages",
+        "FAQs",
+        "Contact Form",
+        "Mobile Responsive"
+      ],
+      "liveUrl": "",
+      "githubUrl": "",
+      "featured": false
+    },
+    {
+      "id": 15,
+      "title": "Octopus Underwater Services Website",
+      "description": "A corporate website for a marine and diving contractor in Qatar, showcasing services, equipment and clients.",
+      "image": "/ous-website/01-home.webp",
+      "images": [
+        "/ous-website/02-about.webp",
+        "/ous-website/03-services.webp",
+        "/ous-website/04-equipment.webp",
+        "/ous-website/05-clients.webp",
+        "/ous-website/06-contact.webp",
+        "/ous-website/07-mobile-home.webp"
+      ],
+      "technologies": [
+        "Next.js",
+        "GSAP"
+      ],
+      "features": [
+        "Services Showcase",
+        "Equipment Catalogue",
+        "Client List",
+        "Scroll Animations",
+        "Contact / Quote Request",
+        "Mobile Responsive"
+      ],
+      "liveUrl": "",
+      "githubUrl": "",
+      "featured": false
+    },
+    {
+      "id": 16,
+      "title": "ASAS Building Management Website",
+      "description": "A bilingual (English/Arabic) marketing website for a building management company.",
+      "image": "/bms-asas-web/01-home-english.webp",
+      "images": [
+        "/bms-asas-web/02-home-arabic.webp",
+        "/bms-asas-web/03-mobile-home.webp"
+      ],
+      "technologies": [
+        "Next.js",
+        "GSAP"
+      ],
+      "features": [
+        "English & Arabic (RTL)",
+        "Scroll Animations",
+        "Services Overview",
+        "Mobile Responsive"
+      ],
+      "liveUrl": "",
+      "githubUrl": "",
+      "featured": false
+    },
+    {
+      "id": 17,
+      "title": "Paddle Up – Court Booking",
+      "description": "A pickleball court booking demo where players book courts and admins manage courts and settings.",
+      "image": "/paddle-up-demo/02-home.webp",
+      "images": [
+        "/paddle-up-demo/03-book-a-court.webp",
+        "/paddle-up-demo/04-my-bookings.webp",
+        "/paddle-up-demo/05-admin-dashboard.webp",
+        "/paddle-up-demo/06-admin-courts.webp",
+        "/paddle-up-demo/07-admin-settings.webp",
+        "/paddle-up-demo/08-mobile-home.webp"
+      ],
+      "technologies": [
+        "Next.js",
+        "React"
+      ],
+      "features": [
+        "Court Booking",
+        "My Bookings",
+        "Admin Dashboard",
+        "Court Management",
+        "Mobile Responsive"
+      ],
+      "liveUrl": "",
+      "githubUrl": "",
+      "featured": false
+    },
+    {
+      "id": 18,
       "title": "Learning Management System (LMS)",
       "description": "A comprehensive learning management system designed for company employees to manage certifications, digital training modules, and track progress with AI-powered feedback and gamification features.",
       "image": "/opticert/opticert-1.png",
@@ -10,7 +733,11 @@
         "/opticert/opticert-3.png",
         "/opticert/opticert-4.png"
       ],
-      "technologies": ["Laravel", "React", "MySQL"],
+      "technologies": [
+        "Laravel",
+        "React",
+        "MySQL"
+      ],
       "features": [
         "Automated Certification Management",
         "Digital Training Modules (Videos, Infographics, Quizzes)",
@@ -26,63 +753,85 @@
       "featured": true
     },
     {
-      "id": 2,
+      "id": 19,
       "title": "Resort Booking Management System",
       "description": "A full-featured resort booking platform that allows guests to browse accommodations, make reservations, and manage their bookings with an intuitive admin panel for resort management.",
       "image": "/rms/rms-1.png",
-      "images":[
-      "/rms/rms-2.png",
-      "/rms/rms-3.png",
-      "/rms/rms-4.png",
-      "rms/rms-5.png",
-      "rms/rms-6.png",
-      "rms/rms-7.png"
-      
+      "images": [
+        "/rms/rms-2.png",
+        "/rms/rms-3.png",
+        "/rms/rms-4.png",
+        "/rms/rms-5.png",
+        "/rms/rms-6.png",
+        "/rms/rms-7.png"
       ],
-      "technologies": ["Laravel", "React", "MySQL"],
-      "features": ["Online Booking", "Room Availability",
-       "Payment Integration",
-       "Guest Management",
-       "Reservation Calendar",
-       "Email Notifications", 
-       "Pricing Management", 
-       "Booking Reports",
-       "virtual 360 tour Map Management",
-       "virtual 360 Tour Map"
-    ],
+      "technologies": [
+        "Laravel",
+        "React",
+        "MySQL"
+      ],
+      "features": [
+        "Online Booking",
+        "Room Availability",
+        "Payment Integration",
+        "Guest Management",
+        "Reservation Calendar",
+        "Email Notifications",
+        "Pricing Management",
+        "Booking Reports",
+        "virtual 360 tour Map Management",
+        "virtual 360 Tour Map"
+      ],
       "liveUrl": "",
       "githubUrl": "",
       "featured": true
     },
     {
-      "id": 3,
+      "id": 20,
       "title": "E-voting System",
       "description": "A secure electronic voting system that incorporates facial recognition technology to ensure voter authentication and prevent fraud in digital elections.",
       "image": "/evote/evote-2.png",
-      "images":[
+      "images": [
         "/evote/evote-1.png",
         "/evote/evote-2.png",
-        "evote/evote-3.png"
+        "/evote/evote-3.png"
       ],
-      "technologies": ["PHP MVC", "MySQL", "Tailwind CSS"],
-      "features": ["Facial Recognition", "Voter Authentication", "Secure Voting", "Real-time Results", "Ballot Management", "Admin Dashboard", "Vote Encryption", "Audit Trail"],
+      "technologies": [
+        "PHP MVC",
+        "MySQL",
+        "Tailwind CSS"
+      ],
+      "features": [
+        "Facial Recognition",
+        "Voter Authentication",
+        "Secure Voting",
+        "Real-time Results",
+        "Ballot Management",
+        "Admin Dashboard",
+        "Vote Encryption",
+        "Audit Trail"
+      ],
       "liveUrl": "",
       "githubUrl": "",
       "featured": false
     },
     {
-      "id": 4,
+      "id": 21,
       "title": "Facebook Messenger Auto-Responder Chatbot",
       "description": "A keyword-based auto-responder chatbot for Facebook Messenger that enables automated customer engagement with support for multimedia messages, template cards, and intelligent keyword matching.",
       "image": "/auto-responder/auto-responder-1.png",
-      "images":[
+      "images": [
         "/auto-responder/auto-responder-2.png",
         "/auto-responder/auto-responder-3.png",
         "/auto-responder/auto-responder-4.png",
         "/auto-responder/auto-responder-5.png",
-        "/auto-responder/auto-responder-6.jfif"
+        "/auto-responder/auto-responder-6.jpg"
       ],
-      "technologies": ["PHP", "Facebook Graph API", "MySQL"],
+      "technologies": [
+        "PHP",
+        "Facebook Graph API",
+        "MySQL"
+      ],
       "features": [
         "Keyword-Based Auto Reply",
         "Multiple Image Attachments",
@@ -98,127 +847,229 @@
       "featured": false
     },
     {
-      "id": 5,
+      "id": 22,
       "title": "Carwash Management System",
       "description": "A streamlined management system for car wash businesses to handle customer appointments, service tracking, and payment processing efficiently.",
       "image": "/cms/cms-1.png",
-      "images":[
+      "images": [
         "/cms/cms-2.png",
         "/cms/cms-3.png"
       ],
-      "technologies": ["PHP", "MySQL", "Tailwind CSS"],
-      "features": ["Appointment Booking", "Service Packages", "Customer Database", "Payment Processing", "Service History", "Staff Management", "SMS Reminders", "Revenue Reports"],
+      "technologies": [
+        "PHP",
+        "MySQL",
+        "Tailwind CSS"
+      ],
+      "features": [
+        "Appointment Booking",
+        "Service Packages",
+        "Customer Database",
+        "Payment Processing",
+        "Service History",
+        "Staff Management",
+        "SMS Reminders",
+        "Revenue Reports"
+      ],
       "liveUrl": "https://infinitycarcare.net/",
       "githubUrl": "",
       "featured": false
     },
     {
-      "id": 6,
+      "id": 23,
       "title": "Food Ordering System",
       "description": "An online food ordering platform that connects customers with restaurants, featuring menu browsing, order placement, and real-time order tracking.",
       "image": "/froms/froms-1.png",
-      "images":[
+      "images": [
         "/froms/froms-2.png",
-        "froms/froms-3.png"
+        "/froms/froms-3.png"
       ],
-      "technologies": ["PHP", "MySQL", "Tailwind CSS"],
-      "features": ["Online Menu", "Order Tracking", "Payment Gateway", "Customer Reviews", "Restaurant Dashboard", "Delivery Management", "Discount Coupons", "Order History"],
+      "technologies": [
+        "PHP",
+        "MySQL",
+        "Tailwind CSS"
+      ],
+      "features": [
+        "Online Menu",
+        "Order Tracking",
+        "Payment Gateway",
+        "Customer Reviews",
+        "Restaurant Dashboard",
+        "Delivery Management",
+        "Discount Coupons",
+        "Order History"
+      ],
       "liveUrl": "",
       "githubUrl": "",
       "featured": false
     },
     {
-      "id": 7,
+      "id": 24,
       "title": "Flowershop Management System",
       "description": "A specialized management system for flower shops to handle inventory, customer orders, seasonal arrangements, and delivery scheduling.",
       "image": "/flowershop/flowershop-1.png",
-      "images":[
+      "images": [
         "/flowershop/flowershop-2.png",
         "/flowershop/flowershop-3.png",
         "/flowershop/flowershop-4.png",
         "/flowershop/flowershop-5.png",
         "/flowershop/flowershop-6.png"
       ],
-      "technologies": ["PHP", "MySQL", "Tailwind CSS"],
-      "features": ["Inventory Management", "Order Processing", "Delivery Scheduling", "Seasonal Catalog", "Custom Arrangements", "Customer Database", "Pricing Calculator", "Sales Reports"],
+      "technologies": [
+        "PHP",
+        "MySQL",
+        "Tailwind CSS"
+      ],
+      "features": [
+        "Inventory Management",
+        "Order Processing",
+        "Delivery Scheduling",
+        "Seasonal Catalog",
+        "Custom Arrangements",
+        "Customer Database",
+        "Pricing Calculator",
+        "Sales Reports"
+      ],
       "liveUrl": "https://philippineflowerstore.com",
       "githubUrl": "",
       "featured": false
     },
     {
-      "id": 8,
+      "id": 25,
       "title": "Web Based Realtime Queueing Management System",
       "description": "A real-time queue management system that uses QR codes for efficient customer flow management in service-oriented businesses.",
       "image": "/qms/qms-1.png",
-      "images":[
+      "images": [
         "/qms/qms-2.png",
         "/qms/qms-3.png",
         "/qms/qms-4.png",
         "/qms/qms-5.png",
         "/qms/qms-6.png"
       ],
-      "technologies": ["PHP", "MySQL", "Bootstrap 4"],
-      "features": ["QR Code Generation", "Real-time Queue", "Digital Display", "SMS Notifications", "Queue Analytics", "Service Priority", "Multiple Counters", "Wait Time Estimation"],
+      "technologies": [
+        "PHP",
+        "MySQL",
+        "Bootstrap 4"
+      ],
+      "features": [
+        "QR Code Generation",
+        "Real-time Queue",
+        "Digital Display",
+        "SMS Notifications",
+        "Queue Analytics",
+        "Service Priority",
+        "Multiple Counters",
+        "Wait Time Estimation"
+      ],
       "liveUrl": "",
       "githubUrl": "",
       "featured": false
     },
     {
-      "id": 9,
+      "id": 26,
       "title": "Student Attendance Monitoring System with Auto Generated QR Code ID",
       "description": "An automated attendance tracking system for educational institutions that generates unique QR codes for students to streamline the attendance process.",
       "image": "/sams/sams-1.png",
-      "images":[
+      "images": [
         "/sams/sams-2.png",
-        "/sams/sams-3.png",
+        "/sams/sams-3.jpg",
         "/sams/sams-4.png"
       ],
-      "technologies": ["PHP", "MySQL", "Bootstrap 4"],
-      "features": ["Auto QR Generation", "Attendance Tracking", "Student Database", "Attendance Reports", "Parent Notifications", "Export to Excel"],
+      "technologies": [
+        "PHP",
+        "MySQL",
+        "Bootstrap 4"
+      ],
+      "features": [
+        "Auto QR Generation",
+        "Attendance Tracking",
+        "Student Database",
+        "Attendance Reports",
+        "Parent Notifications",
+        "Export to Excel"
+      ],
       "liveUrl": "",
       "githubUrl": "",
       "featured": false
     },
     {
-      "id": 10,
+      "id": 27,
       "title": "Gym Management System",
       "description": "A complete gym management solution that handles member registrations, workout tracking, equipment management, and membership billing.",
       "image": "/gms/gms-4.png",
-      "images":[
+      "images": [
         "/gms/gms-1.png",
         "/gms/gms-2.png"
       ],
-      "technologies": ["PHP", "MySQL", "Bootstrap 4"],
-      "features": ["Member Management", "Membership Plans", "Payment Processing", "Workout Tracking", "Equipment Inventory", "Trainer Scheduling", "Attendance Monitoring", "Revenue Analytics"],
-      "liveUrl": "",
-      "githubUrl": "",
-      "featured": false
-    },
-      {
-      "id": 11,
-      "title": "Pet Management System",
-      "description": "A comprehensive pet care management system for veterinary clinics and pet owners to track pet health records, appointments, and medical history.",
-      "image": "/pams/pams-1.png",
-      "images":[
-        "/pams/pams-2.png",
-        "/pams/pams-3.png"
+      "technologies": [
+        "PHP",
+        "MySQL",
+        "Bootstrap 4"
       ],
-      "technologies": ["PHP", "MySQL", "Tailwind CSS"],
-      "features": ["Pet Profiles", "Medical Records", "Appointment Scheduling", "Vaccination Tracking", "Prescription Management", "Owner Portal", "Reminder Notifications", "Health Reports"],
+      "features": [
+        "Member Management",
+        "Membership Plans",
+        "Payment Processing",
+        "Workout Tracking",
+        "Equipment Inventory",
+        "Trainer Scheduling",
+        "Attendance Monitoring",
+        "Revenue Analytics"
+      ],
       "liveUrl": "",
       "githubUrl": "",
       "featured": false
     },
     {
-      "id": 12,
+      "id": 28,
+      "title": "Pet Management System",
+      "description": "A comprehensive pet care management system for veterinary clinics and pet owners to track pet health records, appointments, and medical history.",
+      "image": "/pams/pams-1.png",
+      "images": [
+        "/pams/pams-2.png",
+        "/pams/pams-3.png"
+      ],
+      "technologies": [
+        "PHP",
+        "MySQL",
+        "Tailwind CSS"
+      ],
+      "features": [
+        "Pet Profiles",
+        "Medical Records",
+        "Appointment Scheduling",
+        "Vaccination Tracking",
+        "Prescription Management",
+        "Owner Portal",
+        "Reminder Notifications",
+        "Health Reports"
+      ],
+      "liveUrl": "",
+      "githubUrl": "",
+      "featured": false
+    },
+    {
+      "id": 29,
       "title": "Inventory Management System",
       "description": "A robust inventory management system that helps businesses track stock levels, manage suppliers, and automate reordering processes.",
       "image": "/ims/ims-1.png",
-      "images":[
+      "images": [
         "/ims/ims-2.png"
       ],
-      "technologies": ["PHP", "MySQL", "Tailwind CSS"],
-      "features": ["Stock Tracking", "Supplier Management", "Auto Reordering", "Barcode Scanning", "Multi-warehouse", "Low Stock Alerts", "Purchase Orders", "Inventory Reports"],
+      "technologies": [
+        "PHP",
+        "MySQL",
+        "Tailwind CSS"
+      ],
+      "features": [
+        "Stock Tracking",
+        "Supplier Management",
+        "Auto Reordering",
+        "Barcode Scanning",
+        "Multi-warehouse",
+        "Low Stock Alerts",
+        "Purchase Orders",
+        "Inventory Reports"
+      ],
       "liveUrl": "",
       "githubUrl": "",
       "featured": false

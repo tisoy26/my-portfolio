@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 
 interface ImageGalleryModalProps {
   isOpen: boolean;
@@ -16,11 +16,22 @@ export default function ImageGalleryModal({
   onClose 
 }: ImageGalleryModalProps) {
   const [currentIndex, setCurrentIndex] = useState(initialIndex);
+  const [loadedSrc, setLoadedSrc] = useState("");
+  const scrollRef = useRef<HTMLDivElement>(null);
 
   // Reset index when modal opens with new images
   useEffect(() => {
     setCurrentIndex(initialIndex);
   }, [initialIndex, isOpen]);
+
+  // New image: start at the top, and warm up the neighbours
+  useEffect(() => {
+    if (!isOpen || images.length === 0) return;
+    scrollRef.current?.scrollTo(0, 0);
+    [1, -1].forEach((d) => {
+      new Image().src = images[(currentIndex + d + images.length) % images.length];
+    });
+  }, [currentIndex, isOpen, images]);
 
   // Close modal on Escape key press
   useEffect(() => {
@@ -59,6 +70,7 @@ export default function ImageGalleryModal({
 
   const currentImage = images[currentIndex];
   const hasMultipleImages = images.length > 1;
+  const loading = loadedSrc !== currentImage;
 
   return (
     <div 
@@ -111,12 +123,23 @@ export default function ImageGalleryModal({
         )}
 
         {/* Image */}
-        <div className="relative max-w-full max-h-full overflow-auto">
+        <div
+          ref={scrollRef}
+          className="relative max-w-full max-h-full overflow-auto rounded-lg"
+          onClick={(e) => e.stopPropagation()}
+        >
+          {loading && (
+            <div className="absolute inset-0 min-h-40 min-w-40 flex items-center justify-center">
+              <div className="w-10 h-10 border-4 border-white/20 border-t-white rounded-full animate-spin" aria-label="Loading image" />
+            </div>
+          )}
           <img
+            key={currentImage}
             src={currentImage}
             alt={`${title} - Image ${currentIndex + 1}`}
-            className="max-w-full max-h-full object-contain rounded-lg shadow-2xl"
-            onClick={(e) => e.stopPropagation()}
+            className={`max-w-full object-contain shadow-2xl transition-opacity duration-200 ${loading ? "opacity-0" : "opacity-100"}`}
+            onLoad={() => setLoadedSrc(currentImage)}
+            onError={() => setLoadedSrc(currentImage)}
           />
         </div>
 
