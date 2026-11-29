@@ -153,13 +153,13 @@ function ProjectRow({ project, index, onImageClick }: ProjectRowProps) {
               </div>
               <div className="w-10" />
             </div>
-            {/* Screenshot: slowly scrolls to the bottom of full-page shots on hover */}
+            {/* Screenshot */}
             <div className="relative h-64 lg:h-80 overflow-hidden">
               <img
                 src={project.image}
                 alt={project.title}
                 loading="lazy"
-                className="w-full h-full object-cover object-top group-hover:object-bottom transition-[object-position] duration-[6000ms] ease-in-out motion-reduce:transition-none"
+                className="w-full h-full object-cover object-top"
                 onError={(e) => {
                   e.currentTarget.style.display = "none";
                 }}

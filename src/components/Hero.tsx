@@ -1,3 +1,4 @@
+import projectsData from "@/data/projects.json";
 import { cn } from "@/lib/utils";
 import profileImage from "@/assets/images/profile.jpg";
 import { Badge } from "./ui/badge";
@@ -91,15 +92,15 @@ export default function Hero({
           <ScrollReveal direction="left" delay={0.3}>
             <div className="flex justify-center lg:justify-start space-x-6 pt-2">
               <div className="text-center">
-                <p className="text-2xl font-bold text-neutral-700 dark:text-neutral-300">1+</p>
+                <p className="text-2xl font-bold text-neutral-700 dark:text-neutral-300">2+</p>
                 <p className="text-sm text-neutral-600 dark:text-neutral-400">Years Experience</p>
               </div>
               <div className="text-center">
-                <p className="text-2xl font-bold text-neutral-700 dark:text-neutral-300">10+</p>
+                <p className="text-2xl font-bold text-neutral-700 dark:text-neutral-300">{projectsData.projects.length}+</p>
                 <p className="text-sm text-neutral-600 dark:text-neutral-400">Projects Completed</p>
               </div>
               <div className="text-center">
-                <p className="text-2xl font-bold text-neutral-700 dark:text-neutral-300">15+</p>
+                <p className="text-2xl font-bold text-neutral-700 dark:text-neutral-300">30+</p>
                 <p className="text-sm text-neutral-600 dark:text-neutral-400">Happy Clients</p>
               </div>
             </div>
