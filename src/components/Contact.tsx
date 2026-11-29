@@ -156,7 +156,7 @@ export default function Contact() {
               </div>
 
             {/* Social Links */}
-            <div className="grid grid-cols-2 gap-3">
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
               <SocialLink
                 icon={<IconMail className="h-5 w-5" />}
                 label="Email"

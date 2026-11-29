@@ -215,7 +215,7 @@ function ProjectRow({ project, index, onImageClick }: ProjectRowProps) {
         )}
 
         {/* Project Links */}
-        <div className="flex gap-4 pt-4">
+        <div className="flex gap-4 pt-4 empty:hidden">
           {project.liveUrl && (
             <a
               href={project.liveUrl}

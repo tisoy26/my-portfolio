@@ -90,7 +90,7 @@ export default function Hero({
           
           {/* Social links or stats */}
           <ScrollReveal direction="left" delay={0.3}>
-            <div className="flex justify-center lg:justify-start space-x-6 pt-2">
+            <div className="grid grid-cols-3 gap-3 sm:flex sm:justify-center lg:justify-start sm:gap-6 pt-2">
               <div className="text-center">
                 <p className="text-2xl font-bold text-neutral-700 dark:text-neutral-300">2+</p>
                 <p className="text-sm text-neutral-600 dark:text-neutral-400">Years Experience</p>

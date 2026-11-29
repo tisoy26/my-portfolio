@@ -290,14 +290,15 @@ export default function ChatBot() {
                 </div>
                 <button
                   onClick={() => setIsOpen(false)}
-                  className="text-white hover:bg-white/20 rounded-full p-2 transition-colors"
+                  aria-label="Close chat"
+                  className="text-white bg-transparent border-0 hover:bg-white/20 rounded-full p-2 transition-colors"
                 >
                   <IconX className="h-5 w-5" />
                 </button>
               </div>
 
               {/* Messages */}
-              <div className="h-96 overflow-y-auto p-4 space-y-4 bg-gray-50 dark:bg-black">
+              <div className="h-96 max-h-[calc(100dvh-12rem)] overflow-y-auto p-4 space-y-4 bg-gray-50 dark:bg-black">
                 {messages.map((message) => (
                   <div
                     key={message.id}
@@ -330,13 +331,14 @@ export default function ChatBot() {
                     onChange={(e) => setInputValue(e.target.value)}
                     onKeyPress={handleKeyPress}
                     placeholder="Ask me anything..."
-                    className="flex-1 rounded-lg border border-neutral-300 dark:border-neutral-700 bg-white dark:bg-zinc-800 px-4 py-2 text-sm text-neutral-800 dark:text-neutral-200 placeholder:text-neutral-400 focus:outline-none focus:ring-2 focus:ring-blue-500"
+                    className="flex-1 min-w-0 rounded-lg border border-neutral-300 dark:border-neutral-700 bg-white dark:bg-zinc-800 px-4 py-2 text-sm text-neutral-800 dark:text-neutral-200 placeholder:text-neutral-400 focus:outline-none focus:ring-2 focus:ring-blue-500"
                   />
                   <button
                     onClick={handleSend}
                     disabled={!inputValue.trim()}
                     style={{
                       width: '40px',
+                      flexShrink: 0,
                       height: '40px',
                       backgroundColor: '#2563eb',
                       color: 'white',
