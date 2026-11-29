@@ -64,14 +64,13 @@ export default function Navbar() {
           <NavbarLogo />
           <NavItems items={navItems} activeSection={activeSection} />
           <div className="flex items-center gap-4">
-            <NavbarButton variant="secondary">Resume</NavbarButton>
             <NavbarButton href="#contact" variant="primary">Let's Talk</NavbarButton>
           </div>
         </NavBody>
 
         {/* Mobile Navigation */}
         <MobileNav>
-          <MobileNavHeader>
+          <MobileNavHeader>  
             <NavbarLogo />
             <MobileNavToggle
               isOpen={isMobileMenuOpen}
@@ -101,13 +100,6 @@ export default function Navbar() {
               );
             })}
             <div className="flex w-full flex-col gap-4">
-              <NavbarButton
-                onClick={() => setIsMobileMenuOpen(false)}
-                variant="primary"
-                className="w-full"
-              >
-                Resume
-              </NavbarButton>
               <NavbarButton
                 href="#contact"
                 onClick={() => setIsMobileMenuOpen(false)}

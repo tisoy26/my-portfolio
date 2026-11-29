@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import { Label } from "@/components/ui/label";
 import { Input } from "@/components/ui/input";
 import { cn } from "@/lib/utils";
-import { IconBrandGithub, IconBrandLinkedin, IconBrandFacebook, IconMail } from "@tabler/icons-react";
+import { IconBrandGithub, IconBrandLinkedin, IconBrandFacebook, IconMail, IconArrowUpRight, IconCopy, IconCheck } from "@tabler/icons-react";
 import emailjs from '@emailjs/browser';
 import { ScrollReveal } from "./ui/ScrollReveal";
 
@@ -156,29 +156,30 @@ export default function Contact() {
               </div>
 
             {/* Social Links */}
-            <div className="space-y-4">
+            <div className="grid grid-cols-2 gap-3">
               <SocialLink
                 icon={<IconMail className="h-5 w-5" />}
                 label="Email"
-                value="tisoydemaano13@gmail.com"
+                action="tisoydemaano13@gmail.com"
                 href="mailto:tisoydemaano13@gmail.com"
+                copyValue="tisoydemaano13@gmail.com"
               />
               <SocialLink
                 icon={<IconBrandGithub className="h-5 w-5" />}
                 label="GitHub"
-                value="github.com/tisoy26"
+                action="See my code"
                 href="https://github.com/tisoy26"
               />
               <SocialLink
                 icon={<IconBrandLinkedin className="h-5 w-5" />}
                 label="LinkedIn"
-                value="www.linkedin.com/in/joseph-dave-dema-ano-a4bb942ab"
-                href="www.linkedin.com/in/joseph-dave-dema-ano-a4bb942ab"
+                action="Connect with me"
+                href="https://www.linkedin.com/in/joseph-dave-dema-ano-a4bb942ab"
               />
               <SocialLink
                 icon={<IconBrandFacebook className="h-5 w-5" />}
                 label="Facebook"
-                value="facebook.com/josephdave.demaano.5"
+                action="Say hello"
                 href="https://www.facebook.com/josephdave.demaano.5"
               />
             </div>
@@ -230,30 +231,60 @@ const LabelInputContainer = ({
 const SocialLink = ({
   icon,
   label,
-  value,
+  action,
   href,
+  copyValue,
 }: {
   icon: React.ReactNode;
   label: string;
-  value: string;
+  action: string;
   href: string;
+  copyValue?: string;
 }) => {
+  const [copied, setCopied] = useState(false);
+  const external = href.startsWith("http");
+
+  const copy = async () => {
+    try {
+      await navigator.clipboard.writeText(copyValue!);
+      setCopied(true);
+      setTimeout(() => setCopied(false), 2000);
+    } catch {
+      // Clipboard blocked (e.g. insecure context): the address is still visible to select by hand
+    }
+  };
+
   return (
-    <a
-      href={href}
-      target="_blank"
-      rel="noopener noreferrer"
-      className="group flex items-center gap-4 rounded-lg border border-neutral-800 bg-zinc-900/30 p-4 transition-all hover:border-neutral-700 hover:bg-zinc-900/50"
-    >
-      <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-gradient-to-br from-blue-600/20 to-purple-600/20 text-blue-400 group-hover:from-blue-600/30 group-hover:to-purple-600/30 transition-all">
-        {icon}
-      </div>
-      <div className="flex-1">
-        <p className="text-xs text-neutral-500">{label}</p>
-        <p className="text-sm text-white group-hover:text-blue-400 transition-colors">
-          {value}
-        </p>
-      </div>
-    </a>
+    // Copy button sits beside the link, not inside it: a button can't be nested in an <a>
+    <div className="group relative">
+      <a
+        href={href}
+        {...(external && { target: "_blank", rel: "noopener noreferrer" })}
+        aria-label={`${label}: ${action}`}
+        className="flex h-full flex-col gap-4 rounded-xl border border-neutral-800 bg-zinc-900/30 p-4 transition-all duration-300 group-hover:-translate-y-0.5 group-hover:border-neutral-600 group-hover:bg-zinc-900/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500"
+      >
+        <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-gradient-to-br from-blue-600/20 to-purple-600/20 text-blue-400 transition-all group-hover:from-blue-600/40 group-hover:to-purple-600/40 group-hover:text-white">
+          {icon}
+        </div>
+        <div className="min-w-0">
+          <p className="text-sm font-semibold text-white">{label}</p>
+          <p className="truncate text-xs text-neutral-500 group-hover:text-neutral-300 transition-colors">{action}</p>
+        </div>
+      </a>
+      {copyValue ? (
+        <button
+          type="button"
+          onClick={copy}
+          aria-label={copied ? "Email copied" : "Copy email address"}
+          title={copied ? "Copied!" : "Copy"}
+          className="absolute right-3 top-3 flex h-8 w-8 items-center justify-center rounded-lg border-0 bg-transparent p-0 text-neutral-500 transition-all hover:bg-white/10 hover:text-white group-hover:-translate-y-0.5 focus:outline-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500"
+        >
+          {copied ? <IconCheck className="h-4 w-4 shrink-0 text-green-400" /> : <IconCopy className="h-4 w-4 shrink-0" />}
+        </button>
+      ) : (
+        <IconArrowUpRight className="pointer-events-none absolute right-4 top-6 h-4 w-4 text-neutral-600 transition-all group-hover:translate-x-0.5 group-hover:-translate-y-1 group-hover:text-white" />
+      )}
+      <span aria-live="polite" className="sr-only">{copied ? "Email copied to clipboard" : ""}</span>
+    </div>
   );
 };
